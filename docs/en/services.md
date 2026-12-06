@@ -5,14 +5,14 @@ or more clients.
 
 | Service | What you get | 📱 Android | 🌐 Web | 💬 Telegram | 🤖 AI assistant |
 |---|---|:-:|:-:|:-:|:-:|
-| [Money tracking](features/accounting.md) | Wallets, categories, income, expenses, transfers, capital, recurring operations | ✅ | ✅ | ✅ expense entry | — |
+| [Money tracking](features/accounting.md) | Wallets, categories, income, expenses, transfers, capital, debts, templates, recurring operations | ✅ | ✅ | ✅ expense entry | — |
 | [Currencies and rates](features/currencies.md) | Any currency, pairs, rate history and import, equivalent totals | ✅ | ✅ | — | — |
 | [Reports and analytics](features/reports.md) | Structure, trends, balances, operations feed, period comparison | ✅ | ✅ full | ✅ brief | ✅ |
 | [AI assistant](features/ai.md) | Expenses in plain words, statement import, questions about money | ✅ | ✅ | ✅ | — |
 | [Shared wallet](features/sharing.md) | Invite by link, roles, ownership transfer | ✅ sync | ✅ management | — | — |
 | [Telegram bot](features/telegram.md) | Quick entry and lookup without the app | — | linking | ✅ | — |
 | [MCP for AI assistants](features/mcp.md) | Ask about your spending from LM Studio, Claude and others | — | token issuing | — | ✅ |
-| Account and devices | Google sign-in, active sessions, remote sign-out, account deletion | ✅ | ✅ | — | — |
+| Account and devices | Google or password sign-in, active sessions, remote sign-out, account deletion | ✅ | ✅ | — | — |
 
 ## Cross-cutting principles
 

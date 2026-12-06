@@ -76,7 +76,7 @@ Telegram.**
 | **Server at home, no clouds** | The whole server and the AI run on your computer — and the phone works with no server at all |
 | **Offline first** | The phone keeps the whole database and works without a network; changes go to the server in batches and reach your other devices |
 | **Multi-currency** | Any currency, custom currency pairs, rate history, rates from the ECB, the Bank of Russia and Yahoo Finance |
-| **One account everywhere** | Sign in with Google; the same data in the app, on the web and in the bot |
+| **One account everywhere** | Sign in with Google or a password; the same data in the app, on the web and in the bot |
 | **AI only suggests** | Parsed expenses and statements come back as drafts; only what you confirm is saved |
 | **Answers questions** | "How much did I spend on food in September?" — ask the bot or your own AI assistant; the database does the maths, not the model |
 

@@ -8,14 +8,15 @@
 
     - Android 8.1 or newer.
     - Works offline; syncs in the background.
-    - Sign in with Google (Credential Manager).
+    - Sign in with Google (Credential Manager) or a password.
+    - Tablet in landscape: a side rail and two columns.
     - App lock: PIN code and fingerprint.
     - Bottom navigation: **Operations · Wallets · Report · More**.
 
 === "🌐 Web dashboard"
 
     - Any modern browser, phone-friendly layout.
-    - Sign in with Google.
+    - Sign in with Google or a password.
     - Reports and analytics, exchange rates, access and invitations, AI,
       settings, active devices, account deletion.
 

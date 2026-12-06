@@ -22,6 +22,7 @@ flowchart TB
             REPORT["📊 Reports"]
             MCP["🔌 MCP server"]
             AI["✨ AI"]
+            HELP["📖 Help"]
         end
         BOT["💬 Bot"]
         DB[("🗄 Database")]
@@ -35,13 +36,15 @@ flowchart TB
     ASSIST -- "MCP + personal token" --> GW
     TG <-- "messages" --> BOT
 
-    GW --> AUTH & LEDGER & REPORT & AI & MCP
+    GW --> AUTH & LEDGER & REPORT & AI & MCP & HELP
     BOT --> LEDGER & REPORT & AI
     MCP --> REPORT
     AI --> LLM
+    HELP --> LLM
 
     LEDGER == "writes" ==> DB
     REPORT -. "reads" .-> DB
+    HELP -. "reads" .-> DB
     AUTH -.-> NET
     LEDGER -.-> NET
     BOT -.-> NET
@@ -91,11 +94,12 @@ Live examples of such answers are on the [“What it looks like”](showcase.md)
 | Service | Function |
 |---|---|
 | **Gateway** | Single entry point: routes requests and checks the user's pass |
-| **Sign-in and accounts** | Google sign-in, sessions and devices, roles, Telegram linking, MCP tokens |
-| **Ledger and sync** | Stores wallets, categories and operations; accepts and distributes changes to devices; sharing and invitations; currencies, rates and icons |
+| **Sign-in and accounts** | Google or password sign-in, sessions and devices, roles, Telegram linking, MCP tokens |
+| **Ledger and sync** | Stores wallets, categories, operations and operation templates; accepts and distributes changes to devices; sharing and invitations; currencies, rates and icons |
 | **Reports** | All calculations — balances, turnover, structure, trends, search. Read-only |
 | **AI** | Parses expenses and statements, answers questions; the only component that talks to the language model; writes nothing |
-| **MCP server** | Gives AI assistants wallet tools, read-only |
+| **MCP server** | Gives AI assistants wallet tools — spending, capital, debts; read-only |
+| **Help** | Answers "how does this work?" from the product description with links to its sections; an optional module that writes nothing |
 | **Bot** | Handles Telegram messages and acts on the user's behalf as one more device |
 
 ## Design principles
@@ -106,5 +110,8 @@ Live examples of such answers are on the [“What it looks like”](showcase.md)
   service gets only the rights it needs.
 - **Batch sync**: a device sends its changes in one transaction and fetches
   everyone else's; resending never duplicates anything.
+- **A locked-down perimeter.** HTTPS on the outside, mutual TLS between
+  services and to the database; every service proves who it is and gets only
+  its own rights.
 - **Observability**: metrics, logs, versions and self-describing APIs for
   every service.

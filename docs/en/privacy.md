@@ -9,7 +9,8 @@
   Telegram) is listed honestly on [Your own server at home](self-hosting.md#internet).
 - **Your data on your device.** The app works with a local database; the
   server is for sync and for the features that need it.
-- **Sign in with Google**, no separate password. Tokens on the phone are kept
+- **Sign in with Google or a password.** A password is only accepted over HTTPS, the server keeps
+  only its hash, and sign-in attempts are rate-limited. Tokens on the phone are kept
   in encrypted Android storage.
 - **App lock** — PIN code or fingerprint.
 - **Active sessions** are listed in the settings; any of them can be ended.
