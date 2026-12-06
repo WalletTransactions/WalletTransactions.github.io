@@ -14,13 +14,19 @@ ask about your money in the assistant you already use.
 
 | Tool | Purpose |
 |---|---|
+| `ledger_overview` | Overview: the period with data, wallets, currencies |
 | `list_wallets` | List of wallets |
 | `list_categories` | List of categories |
 | `balance` | Balances on a date |
 | `spending_by_category` | Spending by category for a period, with period comparison |
 | `spending_by_category_by_month` | Monthly spending by category, monthly average, seasonality |
 | `income_expense_by_month` | Income and expenses by month |
-| `search_operations` | Text search over operations, with a total |
+| `search_operations` | Search operations by text, counterparty and kind, with a total |
+| `list_assets` | Capital assets: value, invested, revaluation, return |
+| `list_debts` | Who owes whom: debts by counterparty, with due dates |
+| `list_counterparties` | List of counterparties |
+| `net_worth` | Net worth on a date: cash, assets and (optionally) debts |
+| `net_worth_history` | Net worth over time by month or year |
 
 ## Guarantees
 

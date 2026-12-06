@@ -40,6 +40,18 @@ be marked as a **capital asset** (real estate, a car or other):
 Assets are created and revalued in the app; the web dashboard has a
 "Capital" section.
 
+## Debts
+
+A debt is a wallet of a person or an organisation (a counterparty): "+" means
+they owe you, "−" means you owe them. Lending and repayment are ordinary
+transfers, so income and expenses stay accurate. A debt can have a due date and
+a comment. An MCP assistant sees debts and net worth including debts.
+
+## Operation templates
+
+Save a frequent operation — or a chain of several steps — as a template and run
+it in one tap. Templates sync between your devices.
+
 ## Recurring operations
 
 Subscriptions, rent, salary: a scheduled rule creates operations by itself.
